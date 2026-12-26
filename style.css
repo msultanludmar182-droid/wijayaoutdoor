@@ -9,7 +9,7 @@ h1,h2,h3,.logo{font-family:'Playfair Display',serif}
 .logo{font-size:1.4rem}
 .nav nav{display:flex;gap:24px}
 
-.hero{min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:60px 6%;color:#fff;background:linear-gradient(rgba(12,28,20,.55),rgba(12,28,20,.75)),url('foto/latar.jpeg') center/cover,#2f5a40}
+.hero{min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:60px 6%;color:#fff;background:linear-gradient(rgba(12,28,20,.45),rgba(12,28,20,.65)),url('latar.jpeg') center/cover,#2f5a40}
 .hero h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.15;margin:12px 0 18px}
 .hero i{color:var(--emas)}
 .hero .btn{margin-top:28px}
